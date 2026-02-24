@@ -15,6 +15,7 @@ th, td {
 }
 </style>
 
+<p>Lance Lacson - BSCS</p>
 <a href="http://127.0.0.1:8000/features">features</a>
 <h1>Laravel Features</h1>
 <table>
